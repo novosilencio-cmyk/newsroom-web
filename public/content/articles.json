@@ -1,5 +1,157 @@
 [
   {
+    "id": "indre-frihet-ytre-virkelighet-2026",
+    "section": "Essay",
+    "region": "Global",
+    "country": "",
+    "type": "Filosofisk essay",
+    "language": "nb",
+    "title": "Indre frihet, ytre virkelighet",
+    "summary": "Hvor mye av friheten kan vi finne i oss selv — og hvor mye må vi gjøre mulig for hverandre? Et essay om selvbestemmelse, hjelp, ansvar og nok.",
+    "published": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "priority": 0,
+    "url": "articles/indre-frihet-ytre-virkelighet-2026.html",
+    "author_name": "Moe Aldemas",
+    "tags": {
+      "nb": [
+        "frihet",
+        "selvbestemmelse",
+        "omsorg",
+        "ansvar",
+        "filosofi",
+        "fellesskap"
+      ],
+      "en": [
+        "Freedom",
+        "Autonomy",
+        "Care",
+        "Responsibility",
+        "Philosophy"
+      ]
+    }
+  },
+  {
+    "id": "pengene-trygge-naturen-taper-2026",
+    "section": "Analysis",
+    "region": "Europe",
+    "country": "Norway",
+    "type": "Åpen dokumentbasert undersøkelse",
+    "language": "nb",
+    "title": "Hvem har ansvaret hvis pengene er trygge, men naturen taper?",
+    "summary": "Vi undersøker hvordan pengepolitikken og øvrig politikk ivaretar naturgrunnlaget og framtidige generasjoner. Fire myndigheter er bedt om dokumentasjon.",
+    "published": "2026-11-28",
+    "updated_at": "2026-11-28",
+    "priority": 0,
+    "url": "articles/pengene-trygge-naturen-taper-2026.html",
+    "author_name": "Moe Aldemas",
+    "tags": {
+      "nb": [
+        "Norges Bank",
+        "naturrisiko",
+        "pengepolitikk",
+        "naturgrunnlag",
+        "framtidige generasjoner",
+        "ansvarsdeling"
+      ],
+      "en": [
+        "Norges Bank",
+        "Nature-related risk",
+        "Monetary policy",
+        "Future generations"
+      ]
+    }
+  },
+  {
+    "id": "det-skal-helst-ga-rundt-2026",
+    "section": "Analysis",
+    "region": "Europe",
+    "country": "Norway",
+    "type": "Dokumentbasert analyse med fordypning",
+    "language": "nb",
+    "title": "Det skal helst gå rundt. Også for folk.",
+    "summary": "Norges Banks oppgave, husholdningenes regninger og forskjellen mellom betalingsevne og et liv med handlingsrom.",
+    "published": "2026-11-27",
+    "updated_at": "2026-11-27T23:26:12+01:00",
+    "priority": 0,
+    "url": "articles/det-skal-helst-ga-rundt-2026.html",
+    "tags": {
+      "nb": [
+        "Norges Bank",
+        "styringsrente",
+        "husholdningsøkonomi",
+        "trivsel",
+        "økonomisk bærekraft"
+      ],
+      "en": [
+        "Norges Bank",
+        "Interest rates",
+        "Household finances",
+        "Wellbeing"
+      ]
+    }
+  },
+  {
+    "id": "staten-trenger-mer-enn-god-hukommelse-2026",
+    "section": "Analysis",
+    "region": "Europe",
+    "country": "Norway",
+    "type": "Dokumentbasert analyse med fordypning",
+    "language": "nb",
+    "title": "Staten trenger mer enn god hukommelse",
+    "summary": "Hvordan kan staten bevare kunnskap, samarbeid og handlekraft gjennom tjenestetid og personskifter? En dokumentbasert analyse med UD som holdepunkt.",
+    "published": "2026-11-27",
+    "updated_at": "2026-11-27",
+    "priority": 1,
+    "url": "articles/staten-trenger-mer-enn-god-hukommelse-2026.html",
+    "tags": {
+      "nb": [
+        "offentlig kapasitet",
+        "journalføring",
+        "UD",
+        "overlevering",
+        "institusjonell bærekraft",
+        "trivsel"
+      ],
+      "en": [
+        "Public capacity",
+        "Recordkeeping",
+        "Institutional continuity",
+        "Wellbeing"
+      ]
+    }
+  },
+  {
+    "id": "innlogging-er-bare-begynnelsen-2026",
+    "section": "Analysis",
+    "region": "Europe",
+    "country": "Norway",
+    "type": "Dokumentbasert analyse med fordypning",
+    "language": "nb",
+    "title": "Innlogging er bare begynnelsen",
+    "summary": "Felles IAM som datert eksempel på et større spørsmål: hvem definerer behovet, og hvordan undersøker vi om løsningen gjør arbeidet mulig?",
+    "published": "2026-11-27",
+    "updated_at": "2026-11-27",
+    "priority": 2,
+    "url": "articles/innlogging-er-bare-begynnelsen-2026.html",
+    "tags": {
+      "nb": [
+        "universitet",
+        "Felles IAM",
+        "Sikt",
+        "akademisk frihet",
+        "offentlig styring",
+        "trivsel"
+      ],
+      "en": [
+        "Universities",
+        "Identity and access management",
+        "Academic freedom",
+        "Wellbeing"
+      ]
+    }
+  },
+  {
     "id": "telefonen-kan-repareres-2026",
     "section": "Analysis",
     "region": "Europe",

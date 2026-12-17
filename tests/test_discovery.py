@@ -65,8 +65,13 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_language_entrances_follow_real_registered_pages(self):
         entrances=discovery.published_language_entrances(PUBLIC)
+        self.assertIn(("nb", "nb/"), entrances)
+        self.assertIn(("en", "en/"), entrances)
+        self.assertNotIn(("hi", "hi/"), entrances)
+        self.assertNotIn(("he", "he/"), entrances)
         sitemap=(PUBLIC/"sitemap.xml").read_text(encoding="utf-8")
         llms=(PUBLIC/"llms.txt").read_text(encoding="utf-8")
+        self.assertNotIn("\\n", llms)
         for code,path in entrances:
             self.assertIn(code,LANGUAGES)
             self.assertTrue((PUBLIC/path/"index.html").is_file())

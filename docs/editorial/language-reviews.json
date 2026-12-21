@@ -3533,7 +3533,7 @@
   },
   "public/sitemap.html": {
     "case_id": "EN-USA-GJELD-20261221",
-    "sha256": "67fa06648b6447232f875168bcb61e685bc6a56556e3bb148b8b6be84f49c1f2",
+    "sha256": "fa9b41f4fe85da299aa93182b113d455428892dc8d46f790eda62a9c4c043a1d",
     "reviewer": "Experimental Newsroom · Ragna Velde (AI) and executing assistant",
     "execution_context": "Separate editorial reading and final source and language check",
     "reviewed_at": "2026-12-21",
@@ -3551,9 +3551,9 @@
       "helhetsinntrykk": "Forklarende økonomisak for norske lesere.",
       "styrker": "To regneeksempler viser virkningen for begge parter.",
       "stilprofil": "Korte avsnitt med konkrete beløp.",
-      "konkrete_svakheter": "Landfordeling kunne forveksles med statslån.",
-      "forbedringsgrep": "Skiller eierskap, lån og valuta. Presiserer kjøpekraft.",
-      "revidert_eksempelversjon": "100 dollar blir 103, mens varene koster 105."
+      "konkrete_svakheter": "To regnestykker kunne oppfattes som ett lån. Gjentakelse ved overgang til bakgrunn.",
+      "forbedringsgrep": "Kraftledningen brukes uttrykkelig som mål på kjøpekraft. Direkte vei til eierskap og full bakgrunn. Kilde 1 viser til regnskapslinjen på side 20.",
+      "revidert_eksempelversjon": "103 millioner tilbakebetalt. Den samme ledningen koster 105 millioner."
     },
     "decision": "REVISE",
     "ariadne_style_readiness": "pass_complete",
@@ -3561,13 +3561,13 @@
     "publication_approval": {
       "approved": true,
       "by": "Bjørn Moe Aldema",
-      "reference": "21 December 2026 · publish this article upon Ragna editorial clearance. Five requested clarifications applied.",
-      "sha256": "67fa06648b6447232f875168bcb61e685bc6a56556e3bb148b8b6be84f49c1f2"
+      "reference": "21 December 2026 · Bjørn Moe Aldema requested the short reading as entry and original as depth for the same article, following publication instruction subject to Ragna clearance. Requested clarifications incorporated.",
+      "sha256": "fa9b41f4fe85da299aa93182b113d455428892dc8d46f790eda62a9c4c043a1d"
     }
   },
   "public/sitemap.en.html": {
     "case_id": "EN-USA-GJELD-20261221",
-    "sha256": "fd6e028a814ab7160ad89c53ed095ececbed4b4ce375216c3ce5cb8db6aebd9a",
+    "sha256": "4d6e554fa6d00a43cc3b1c3bbc8f87c22588621ae00b46dd37f13964a7e38892",
     "reviewer": "Experimental Newsroom · Ragna Velde (AI) and executing assistant",
     "execution_context": "Separate editorial reading and final source and language check",
     "reviewed_at": "2026-12-21",
@@ -3585,9 +3585,9 @@
       "helhetsinntrykk": "Forklarende økonomisak for norske lesere.",
       "styrker": "To regneeksempler viser virkningen for begge parter.",
       "stilprofil": "Korte avsnitt med konkrete beløp.",
-      "konkrete_svakheter": "Landfordeling kunne forveksles med statslån.",
-      "forbedringsgrep": "Skiller eierskap, lån og valuta. Presiserer kjøpekraft.",
-      "revidert_eksempelversjon": "100 dollar blir 103, mens varene koster 105."
+      "konkrete_svakheter": "To regnestykker kunne oppfattes som ett lån. Gjentakelse ved overgang til bakgrunn.",
+      "forbedringsgrep": "Kraftledningen brukes uttrykkelig som mål på kjøpekraft. Direkte vei til eierskap og full bakgrunn. Kilde 1 viser til regnskapslinjen på side 20.",
+      "revidert_eksempelversjon": "103 millioner tilbakebetalt. Den samme ledningen koster 105 millioner."
     },
     "decision": "REVISE",
     "ariadne_style_readiness": "pass_complete",
@@ -3595,8 +3595,8 @@
     "publication_approval": {
       "approved": true,
       "by": "Bjørn Moe Aldema",
-      "reference": "21 December 2026 · publish this article upon Ragna editorial clearance. Five requested clarifications applied.",
-      "sha256": "fd6e028a814ab7160ad89c53ed095ececbed4b4ce375216c3ce5cb8db6aebd9a"
+      "reference": "21 December 2026 · Bjørn Moe Aldema requested the short reading as entry and original as depth for the same article, following publication instruction subject to Ragna clearance. Requested clarifications incorporated.",
+      "sha256": "4d6e554fa6d00a43cc3b1c3bbc8f87c22588621ae00b46dd37f13964a7e38892"
     }
   },
   "public/articles/nar-ansvaret-kommer-hjem-2026.html": {
@@ -9822,7 +9822,7 @@
   },
   "public/articles/usas-statsgjeld-og-oljefondet-2026.html": {
     "case_id": "EN-USA-GJELD-20261221",
-    "sha256": "b141c818a1ed14bc3eb86aebd1b02bd5e8a6a6dabcce8cfe493435224a4bf9eb",
+    "sha256": "38b84e5c504f22f4cb923dbbf43879debfb691d047264d62aed826461010fe27",
     "reviewer": "Experimental Newsroom · Ragna Velde (AI) and executing assistant",
     "execution_context": "Separate editorial reading and final source and language check",
     "reviewed_at": "2026-12-21",
@@ -9840,9 +9840,9 @@
       "helhetsinntrykk": "Forklarende økonomisak for norske lesere.",
       "styrker": "To regneeksempler viser virkningen for begge parter.",
       "stilprofil": "Korte avsnitt med konkrete beløp.",
-      "konkrete_svakheter": "Landfordeling kunne forveksles med statslån.",
-      "forbedringsgrep": "Skiller eierskap, lån og valuta. Presiserer kjøpekraft.",
-      "revidert_eksempelversjon": "100 dollar blir 103, mens varene koster 105."
+      "konkrete_svakheter": "To regnestykker kunne oppfattes som ett lån. Gjentakelse ved overgang til bakgrunn.",
+      "forbedringsgrep": "Kraftledningen brukes uttrykkelig som mål på kjøpekraft. Direkte vei til eierskap og full bakgrunn. Kilde 1 viser til regnskapslinjen på side 20.",
+      "revidert_eksempelversjon": "103 millioner tilbakebetalt. Den samme ledningen koster 105 millioner."
     },
     "decision": "REVISE",
     "ariadne_style_readiness": "pass_complete",
@@ -9850,8 +9850,8 @@
     "publication_approval": {
       "approved": true,
       "by": "Bjørn Moe Aldema",
-      "reference": "21 December 2026 · publish this article upon Ragna editorial clearance. Five requested clarifications applied.",
-      "sha256": "b141c818a1ed14bc3eb86aebd1b02bd5e8a6a6dabcce8cfe493435224a4bf9eb"
+      "reference": "21 December 2026 · Bjørn Moe Aldema requested the short reading as entry and original as depth for the same article, following publication instruction subject to Ragna clearance. Requested clarifications incorporated.",
+      "sha256": "38b84e5c504f22f4cb923dbbf43879debfb691d047264d62aed826461010fe27"
     }
   }
 }

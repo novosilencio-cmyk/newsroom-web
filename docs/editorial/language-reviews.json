@@ -12033,5 +12033,39 @@
       "reference": "28 November 2026: Dfm Publiser, following approved reading version 1.2; docs/editorial/inner-freedom-release-2026-11-28.md#scope-and-authority",
       "sha256": "df76124e603629a66db4678d08495df24bcac9370a01acfc18ca999528b86f1d"
     }
+  },
+  "public/articles/usas-statsgjeld-og-oljefondet-2026.html": {
+    "case_id": "EN-USA-GJELD-20261221",
+    "sha256": "023943107121c5b11e695a25a62dce03e83fcdfc5196d90ed401b83c2150c03f",
+    "reviewer": "Experimental Newsroom · Ragna Velde (AI) and executing assistant",
+    "execution_context": "Separate editorial reading and final source and language check",
+    "reviewed_at": "2026-12-21",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/usas-statsgjeld-og-oljefondet-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/articles/usas-statsgjeld-og-oljefondet-2026.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/usas-statsgjeld-og-oljefondet-2026.html#k3",
+    "loaded_modules": [
+      {
+        "source": "Ariadne STANDARD_REPERTOIRE and RUNTIME_WRITING_BINDING_001",
+        "revision": "main 2026-12-21",
+        "application_ref": "https://experimentalnewsroom.org/articles/usas-statsgjeld-og-oljefondet-2026.html"
+      }
+    ],
+    "stages": {
+      "helhetsinntrykk": "Forklarende økonomisak for norske lesere.",
+      "styrker": "To regneeksempler viser virkningen for begge parter.",
+      "stilprofil": "Korte avsnitt med konkrete beløp.",
+      "konkrete_svakheter": "Landfordeling kunne forveksles med statslån.",
+      "forbedringsgrep": "Skiller eierskap, lån og valuta. Presiserer kjøpekraft.",
+      "revidert_eksempelversjon": "100 dollar blir 103, mens varene koster 105."
+    },
+    "decision": "REVISE",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "21 December 2026 · publish this article upon Ragna editorial clearance. Five requested clarifications applied.",
+      "sha256": "023943107121c5b11e695a25a62dce03e83fcdfc5196d90ed401b83c2150c03f"
+    }
   }
 }

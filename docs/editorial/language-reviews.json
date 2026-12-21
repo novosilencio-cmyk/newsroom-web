@@ -3533,7 +3533,7 @@
   },
   "public/sitemap.html": {
     "case_id": "EN-USA-GJELD-20261221",
-    "sha256": "f0e5ffb8fae097f80dfca7964090e09636888bc127132edc555a19770ab9a248",
+    "sha256": "67fa06648b6447232f875168bcb61e685bc6a56556e3bb148b8b6be84f49c1f2",
     "reviewer": "Experimental Newsroom · Ragna Velde (AI) and executing assistant",
     "execution_context": "Separate editorial reading and final source and language check",
     "reviewed_at": "2026-12-21",
@@ -3562,12 +3562,12 @@
       "approved": true,
       "by": "Bjørn Moe Aldema",
       "reference": "21 December 2026 · publish this article upon Ragna editorial clearance. Five requested clarifications applied.",
-      "sha256": "f0e5ffb8fae097f80dfca7964090e09636888bc127132edc555a19770ab9a248"
+      "sha256": "67fa06648b6447232f875168bcb61e685bc6a56556e3bb148b8b6be84f49c1f2"
     }
   },
   "public/sitemap.en.html": {
     "case_id": "EN-USA-GJELD-20261221",
-    "sha256": "12bb12c068afdee0b3076ddaad9ce24866fe93ed627ddfb79cf830d6891a1350",
+    "sha256": "fd6e028a814ab7160ad89c53ed095ececbed4b4ce375216c3ce5cb8db6aebd9a",
     "reviewer": "Experimental Newsroom · Ragna Velde (AI) and executing assistant",
     "execution_context": "Separate editorial reading and final source and language check",
     "reviewed_at": "2026-12-21",
@@ -3596,7 +3596,7 @@
       "approved": true,
       "by": "Bjørn Moe Aldema",
       "reference": "21 December 2026 · publish this article upon Ragna editorial clearance. Five requested clarifications applied.",
-      "sha256": "12bb12c068afdee0b3076ddaad9ce24866fe93ed627ddfb79cf830d6891a1350"
+      "sha256": "fd6e028a814ab7160ad89c53ed095ececbed4b4ce375216c3ce5cb8db6aebd9a"
     }
   },
   "public/articles/nar-ansvaret-kommer-hjem-2026.html": {

@@ -81,6 +81,24 @@ class DiscoveryTests(unittest.TestCase):
                 continue
             self.assertNotIn(english_name(code)+" entrance: "+BASE+code+"/",llms)
 
+    def test_sitemap_does_not_invent_language_entrance_dates(self):
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        with TemporaryDirectory() as temporary:
+            public = Path(temporary)
+            for code in ("nb", "en"):
+                (public / code).mkdir()
+                (public / code / "index.html").write_text(f'<html lang="{code}"></html>', encoding="utf-8")
+            with patch.object(discovery, "PUBLIC", public), \
+                    patch.object(discovery, "build_reader_support"), \
+                    patch.object(discovery, "build_reader_navigation"):
+                discovery.build([])
+            entries = ET.parse(public / "sitemap.xml").findall("{*}url")
+            for code in ("nb", "en"):
+                matches = [e for e in entries if e.findtext("{*}loc") == BASE + code + "/"]
+                self.assertEqual(len(matches), 1)
+                self.assertIsNone(matches[0].find("{*}lastmod"))
+
     def test_language_entrance_requires_actual_html_lang(self):
         from tempfile import TemporaryDirectory
         with TemporaryDirectory() as temporary:

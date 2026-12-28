@@ -9853,5 +9853,39 @@
       "reference": "21 December 2026 · Bjørn Moe Aldema requested the short reading as entry and original as depth for the same article, following publication instruction subject to Ragna clearance. Requested clarifications incorporated.",
       "sha256": "38b84e5c504f22f4cb923dbbf43879debfb691d047264d62aed826461010fe27"
     }
+  },
+  "public/articles/nar-omsorg-blir-passivisering-2026.html": {
+    "case_id": "EN-OMSORG-20261228",
+    "sha256": "6bddee7ea559f42e53ce0794454fe2210dc71017bfa9d6fefa8595bfb0cbdfb5",
+    "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
+    "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
+    "reviewed_at": "2026-12-28",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html#kilder",
+    "loaded_modules": [
+      {
+        "source": "Ragna Velde · Dynamic Editorial Lead, Diana · Communication and reader presence",
+        "revision": "main 2026-12-28",
+        "application_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html"
+      }
+    ],
+    "stages": {
+      "helhetsinntrykk": "Prinsipiell analyse med klubbhuset som ramme.",
+      "styrker": "De ventende barna synliggjør hvem som bærer kostnaden.",
+      "stilprofil": "Konkrete situasjoner og åpne spørsmål.",
+      "konkrete_svakheter": "Fars tilbaketrekning kan forveksles med målt tidsbruk. Avslutningen forklarte for mye.",
+      "forbedringsgrep": "Skiller tidsbruk og krav, avgrenser studiene og lar gutten få siste ord.",
+      "revidert_eksempelversjon": "Kan jeg komme et kvarter før og sette ut målene i stedet?"
+    },
+    "decision": "REVISE",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
+      "sha256": "6bddee7ea559f42e53ce0794454fe2210dc71017bfa9d6fefa8595bfb0cbdfb5"
+    }
   }
 }

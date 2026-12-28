@@ -3533,7 +3533,7 @@
   },
   "public/sitemap.html": {
     "case_id": "EN-OMSORG-20261228",
-    "sha256": "24bc8fead349c1129324cd1b4b9ec4ad364f4910979c3b5c0740908a5dbbc02b",
+    "sha256": "4a27524f399ff708b2e2bbb9e0b974e0694452116b2393d7837d2b232230fcf6",
     "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
     "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
     "reviewed_at": "2026-12-28",
@@ -3562,12 +3562,12 @@
       "approved": true,
       "by": "Bjørn Moe Aldema",
       "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "24bc8fead349c1129324cd1b4b9ec4ad364f4910979c3b5c0740908a5dbbc02b"
+      "sha256": "4a27524f399ff708b2e2bbb9e0b974e0694452116b2393d7837d2b232230fcf6"
     }
   },
   "public/sitemap.en.html": {
     "case_id": "EN-OMSORG-20261228",
-    "sha256": "dc6f1d6d3fa220b1a57f88df732ae2bea5328b3738eedd9f8e6b2e085dfd8f70",
+    "sha256": "867df9d66b1d0474058f7fef62880bb6259db10f9615512927d99578ccbfe742",
     "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
     "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
     "reviewed_at": "2026-12-28",
@@ -3596,7 +3596,7 @@
       "approved": true,
       "by": "Bjørn Moe Aldema",
       "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "dc6f1d6d3fa220b1a57f88df732ae2bea5328b3738eedd9f8e6b2e085dfd8f70"
+      "sha256": "867df9d66b1d0474058f7fef62880bb6259db10f9615512927d99578ccbfe742"
     }
   },
   "public/articles/nar-ansvaret-kommer-hjem-2026.html": {
@@ -9856,7 +9856,7 @@
   },
   "public/articles/nar-omsorg-blir-passivisering-2026.html": {
     "case_id": "EN-OMSORG-20261228",
-    "sha256": "6bddee7ea559f42e53ce0794454fe2210dc71017bfa9d6fefa8595bfb0cbdfb5",
+    "sha256": "bc53527f8e6c2a660cabf064ca8e5d077addc970e6cf3a5bcc2c8b310f849498",
     "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
     "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
     "reviewed_at": "2026-12-28",
@@ -9885,7 +9885,7 @@
       "approved": true,
       "by": "Bjørn Moe Aldema",
       "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "6bddee7ea559f42e53ce0794454fe2210dc71017bfa9d6fefa8595bfb0cbdfb5"
+      "sha256": "bc53527f8e6c2a660cabf064ca8e5d077addc970e6cf3a5bcc2c8b310f849498"
     }
   }
 }

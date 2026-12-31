@@ -765,101 +765,33 @@
     }
   },
   "public/index.html": {
-    "case_id": "EN-OMSORG-20261228",
-    "sha256": "8b3a881fa3cb055f64c5d7a7e08f458ec35843d0de1dbbe9a9e818f7653b1728",
-    "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
-    "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
-    "reviewed_at": "2026-12-28",
-    "comparison_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html",
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "23b7602ccb08214646374e2eb70eeb251c979058b9c25a34ec4ca11b53376958",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
     "reader_journey_ref": "https://experimentalnewsroom.org/index.html",
-    "semantic_control_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html#kilder",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html#kilder",
     "loaded_modules": [
       {
-        "source": "Ragna Velde · Dynamic Editorial Lead, Diana · Communication and reader presence",
-        "revision": "main 2026-12-28",
-        "application_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html"
-      }
-    ],
-    "stages": {
-      "helhetsinntrykk": "Norsk inngang til analysen, med lenke og tydelig språk.",
-      "styrker": "De ventende barna synliggjør hvem som bærer kostnaden.",
-      "stilprofil": "Konkrete situasjoner og åpne spørsmål.",
-      "konkrete_svakheter": "Nye oppføringer må ha samme tittel og ingress på alle flater.",
-      "forbedringsgrep": "Samme tittel, ingress og lenkemål i søk og på forsider.",
-      "revidert_eksempelversjon": "Far kjører ned med nøkkelen da sønnen har forsovet seg. Det interessante skjer når treneren spør hva som hendte."
-    },
-    "decision": "REVISE",
-    "ariadne_style_readiness": "pass_complete",
-    "source_status": "READY_FOR_EDITORIAL_REVIEW",
-    "publication_approval": {
-      "approved": true,
-      "by": "Bjørn Moe Aldema",
-      "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "8b3a881fa3cb055f64c5d7a7e08f458ec35843d0de1dbbe9a9e818f7653b1728"
-    }
-  },
-  "public/nb/index.html": {
-    "case_id": "EN-OMSORG-20261228",
-    "sha256": "24af8abe9857d0138da41438946865aae09022402cb47d3c6e7d27b59c6b1838",
-    "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
-    "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
-    "reviewed_at": "2026-12-28",
-    "comparison_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html",
-    "reader_journey_ref": "https://experimentalnewsroom.org/nb/index.html",
-    "semantic_control_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html#kilder",
-    "loaded_modules": [
-      {
-        "source": "Ragna Velde · Dynamic Editorial Lead, Diana · Communication and reader presence",
-        "revision": "main 2026-12-28",
-        "application_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html"
-      }
-    ],
-    "stages": {
-      "helhetsinntrykk": "Norsk inngang til analysen, med lenke og tydelig språk.",
-      "styrker": "De ventende barna synliggjør hvem som bærer kostnaden.",
-      "stilprofil": "Konkrete situasjoner og åpne spørsmål.",
-      "konkrete_svakheter": "Nye oppføringer må ha samme tittel og ingress på alle flater.",
-      "forbedringsgrep": "Samme tittel, ingress og lenkemål i søk og på forsider.",
-      "revidert_eksempelversjon": "Far kjører ned med nøkkelen da sønnen har forsovet seg. Det interessante skjer når treneren spør hva som hendte."
-    },
-    "decision": "REVISE",
-    "ariadne_style_readiness": "pass_complete",
-    "source_status": "READY_FOR_EDITORIAL_REVIEW",
-    "publication_approval": {
-      "approved": true,
-      "by": "Bjørn Moe Aldema",
-      "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "24af8abe9857d0138da41438946865aae09022402cb47d3c6e7d27b59c6b1838"
-    }
-  },
-  "public/en/index.html": {
-    "case_id": "EN-SOLITUDE-1615-20261025",
-    "sha256": "b0cf44b96b1406165460a60dbe65be1a5d87ee5727a0d5cd0e339b75dc2fd7c7",
-    "reviewer": "Sjeherasad AI writer; separate bilingual AI check; executing assistant Ariadne/Alma integration review",
-    "execution_context": "Separate AI contexts with inherited history, not blind or human validation; unchanged legacy text retains its prior review",
-    "reviewed_at": "2026-10-25",
-    "comparison_ref": "docs/editorial/own-voice-release-2026-10-25.md#comparison",
-    "reader_journey_ref": "docs/editorial/own-voice-release-2026-10-25.md#reader-journey",
-    "semantic_control_ref": "docs/editorial/own-voice-release-2026-10-25.md#semantic-control",
-    "loaded_modules": [
-      {
-        "source": "OOS-Core/OOS_MASTER/ATRIET/WRITING_STYLE/ARIADNE/RUNTIME_WRITING_BINDING_001.json",
-        "revision": "e7f56a7bad10d14a1d00d0ae644a1894a6dcd882",
-        "application_ref": "docs/editorial/own-voice-release-2026-10-25.md#six-stages"
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/index.html"
       },
       {
-        "source": "OOS-Core/OOS_MASTER/CORE/AGENTS/SJEHERASAD/STANDARD_REPERTOIRE.md",
-        "revision": "0872af0da8b1593a7569766757928fd9606a3dd9",
-        "application_ref": "docs/editorial/own-voice-release-2026-10-25.md#six-stages"
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/index.html"
       }
     ],
     "stages": {
-      "helhetsinntrykk": "Existing reader entrance with a new bilingual essay entry.",
-      "styrker": "Two kinds of silence; four distinct literary/religious perspectives; no outsider superiority claim.",
-      "stilprofil": "Reflective literary essay; headings and an optional research disclosure; purpose and uncertainty preserved.",
-      "konkrete_svakheter": "Earlier transitions interrupted thought; revisions preserve explanation while integrating its movement. Translation checked separately.",
-      "forbedringsgrep": "Final approved Norwegian body retained; English equivalent reviewed; reciprocal language links and sources; discovery changes limited to this new entry.",
-      "revidert_eksempelversjon": "Final generated HTML exact SHA-256 bound here; original body and inherited discovery prose preserved."
+      "helhetsinntrykk": "En ny inngang til ett essay på tre språk.",
+      "styrker": "Alle språk kan åpnes direkte.",
+      "stilprofil": "Kort inngang med essayets egen tittel og undertittel.",
+      "konkrete_svakheter": "En felles norskspråklig tittel ville skjult de oversatte versjonene.",
+      "forbedringsgrep": "Velg overskrift etter inngangens språk. Vis tre separate artikler via språklenkene i samme oppføring.",
+      "revidert_eksempelversjon": "Too Little Life of Our Own"
     },
     "decision": "COMBINE",
     "ariadne_style_readiness": "pass_complete",
@@ -867,131 +799,86 @@
     "publication_approval": {
       "approved": true,
       "by": "Bjørn Moe Aldema",
-      "reference": "2026-10-25 explicit instruction: Publiser på norsk og engelsk. Redaksjonen gjør siste gjennomgang først. Case 1615 release record.",
-      "sha256": "b0cf44b96b1406165460a60dbe65be1a5d87ee5727a0d5cd0e339b75dc2fd7c7"
-    },
-    "previous_review": {
-      "case_id": "EN-SOLITUDE-1615-20261025",
-      "sha256": "b0cf44b96b1406165460a60dbe65be1a5d87ee5727a0d5cd0e339b75dc2fd7c7",
-      "reviewer": "Sjeherasad AI writer; separate bilingual AI check; executing assistant Ariadne/Alma integration review",
-      "execution_context": "Separate AI contexts with inherited history, not blind or human validation; unchanged legacy text retains its prior review",
-      "reviewed_at": "2026-10-25",
-      "comparison_ref": "docs/editorial/own-voice-release-2026-10-25.md#comparison",
-      "reader_journey_ref": "docs/editorial/own-voice-release-2026-10-25.md#reader-journey",
-      "semantic_control_ref": "docs/editorial/own-voice-release-2026-10-25.md#semantic-control",
-      "loaded_modules": [
-        {
-          "source": "OOS-Core/OOS_MASTER/ATRIET/WRITING_STYLE/ARIADNE/RUNTIME_WRITING_BINDING_001.json",
-          "revision": "e7f56a7bad10d14a1d00d0ae644a1894a6dcd882",
-          "application_ref": "docs/editorial/own-voice-release-2026-10-25.md#six-stages"
-        },
-        {
-          "source": "OOS-Core/OOS_MASTER/CORE/AGENTS/SJEHERASAD/STANDARD_REPERTOIRE.md",
-          "revision": "0872af0da8b1593a7569766757928fd9606a3dd9",
-          "application_ref": "docs/editorial/own-voice-release-2026-10-25.md#six-stages"
-        }
-      ],
-      "stages": {
-        "helhetsinntrykk": "Existing reader entrance with a new bilingual essay entry.",
-        "styrker": "Two kinds of silence; four distinct literary/religious perspectives; no outsider superiority claim.",
-        "stilprofil": "Reflective literary essay; headings and an optional research disclosure; purpose and uncertainty preserved.",
-        "konkrete_svakheter": "Earlier transitions interrupted thought; revisions preserve explanation while integrating its movement. Translation checked separately.",
-        "forbedringsgrep": "Final approved Norwegian body retained; English equivalent reviewed; reciprocal language links and sources; discovery changes limited to this new entry.",
-        "revidert_eksempelversjon": "Final generated HTML exact SHA-256 bound here; original body and inherited discovery prose preserved."
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "23b7602ccb08214646374e2eb70eeb251c979058b9c25a34ec4ca11b53376958"
+    }
+  },
+  "public/nb/index.html": {
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "7c181e30b208e4b9e42c59a826c9b63d41aff0636673dc8af747ad133ddfa147",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/nb/index.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.html#kilder",
+    "loaded_modules": [
+      {
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/nb/index.html"
       },
-      "decision": "COMBINE",
-      "ariadne_style_readiness": "pass_complete",
-      "source_status": "READY_FOR_EDITORIAL_REVIEW",
-      "publication_approval": {
-        "approved": true,
-        "by": "Bjørn Moe Aldema",
-        "reference": "2026-10-25 explicit instruction: Publiser på norsk og engelsk. Redaksjonen gjør siste gjennomgang først. Case 1615 release record.",
-        "sha256": "b0cf44b96b1406165460a60dbe65be1a5d87ee5727a0d5cd0e339b75dc2fd7c7"
-      },
-      "previous_review": {
-        "case_id": "STRIPE-READER-SUPPORT-20261013",
-        "reviewer": "Executing assistant applying loaded Ariadne repertoire; same-assistant review",
-        "execution_context": "Reader-support translation and navigation integration; no native-speaker or independent certification",
-        "reviewed_at": "2026-10-13",
-        "loaded_modules": [
-          {
-            "source": "oos-trained-agent-runtime/ariadne_standard_repertoire.md",
-            "revision": "runtime-read-2026-10-13",
-            "application_ref": "docs/editorial/reader-support-release-2026-10-13.md#six-stages"
-          },
-          {
-            "source": "oos-trained-agent-runtime/ariadne_editorial_transfer.md",
-            "revision": "runtime-read-2026-10-13",
-            "application_ref": "docs/editorial/reader-support-release-2026-10-13.md#six-stages"
-          },
-          {
-            "source": "oos-trained-agent-runtime/ariadne_language_harvest_module.md",
-            "revision": "runtime-read-2026-10-13",
-            "application_ref": "docs/editorial/reader-support-release-2026-10-13.md#six-stages"
-          },
-          {
-            "source": "oos-trained-agent-runtime/ariadne_norwegian_english_module.md",
-            "revision": "runtime-read-2026-10-13",
-            "application_ref": "docs/editorial/reader-support-release-2026-10-13.md#six-stages"
-          }
-        ],
-        "stages": {
-          "helhetsinntrykk": "Clear route from freely readable journalism to an optional one-time contribution.",
-          "styrker": "Preserves independent editorial decisions, voluntary amount and established refund period.",
-          "stilprofil": "Plain service copy, visible currency and recipient; Argentine Spanish uses voseo.",
-          "konkrete_svakheter": "Earlier page mixed active journalism with unready Atriet/general choices and stale payment status.",
-          "forbedringsgrep": "Separate eight language URLs and localised checkout copy; article-body prose remains unchanged.",
-          "revidert_eksempelversjon": "Exact HTML SHA-256 recorded; page checked for language, recipient, NOK, one-time contribution and 14-day refund correspondence."
-        },
-        "comparison_ref": "docs/editorial/reader-support-release-2026-10-13.md#comparison",
-        "reader_journey_ref": "docs/editorial/reader-support-release-2026-10-13.md#reader-journey",
-        "semantic_control_ref": "docs/editorial/reader-support-release-2026-10-13.md#semantic-control",
-        "decision": "REVISE",
-        "ariadne_style_readiness": "pass_complete",
-        "source_status": "READY_FOR_EDITORIAL_REVIEW",
-        "sha256": "3ccd4099239bc6dedc635adc5950e001f42018f117ea5caa8040a7c54fd6e73b",
-        "publication_approval": {
-          "approved": true,
-          "by": "Executing editor under Bjørn’s explicit instruction to refine and integrate reader support on ExperimentalNewsroom.org",
-          "reference": "CURRENT_CHAT_20261013_124812_FOREDLE_OG_GJOR_DET_AND_125132_ARGENTINA_BRAZIL",
-          "sha256": "3ccd4099239bc6dedc635adc5950e001f42018f117ea5caa8040a7c54fd6e73b"
-        },
-        "source_scope": "Stripe account/link API readbacks and existing support terms; article facts and original source scope retained.",
-        "previous_review": {
-          "case_id": "EN-AI-CONSCIOUSNESS-ESSAY-20261004",
-          "reviewer": "ChatGPT applying Eira/Liv/Ada/Ariadne/Alma/Eva functions",
-          "execution_context": "Same-assistant Arabic translation/RTL review and bounded language-link correction; nine published essay bodies preserved; no independent human native proofreading",
-          "reviewed_at": "2026-10-04",
-          "loaded_modules": [
-            {
-              "source": "OOS_MASTER/PMH/PROJECTS/EXPERIMENTAL_NEWSROOM/ARIADNE_LANGUAGE_COMPARISON_AND_REALIZATION_WORKFLOW_001.md",
-              "revision": "git-blob:5c026e8f16bf19697719d15416ab085429e91c30",
-              "application_ref": "docs/editorial/essay-arabic-correction-2026-10-04.md"
-            }
-          ],
-          "stages": {
-            "helhetsinntrykk": "docs/editorial/essay-arabic-correction-2026-10-04.md#helhetsinntrykk",
-            "styrker": "docs/editorial/essay-arabic-correction-2026-10-04.md#styrker",
-            "stilprofil": "docs/editorial/essay-arabic-correction-2026-10-04.md#stilprofil",
-            "konkrete_svakheter": "docs/editorial/essay-arabic-correction-2026-10-04.md#konkrete-svakheter",
-            "forbedringsgrep": "docs/editorial/essay-arabic-correction-2026-10-04.md#forbedringsgrep",
-            "revidert_eksempelversjon": "docs/editorial/essay-arabic-correction-2026-10-04.md#revidert-eksempelversjon"
-          },
-          "comparison_ref": "docs/editorial/essay-arabic-correction-2026-10-04.md",
-          "reader_journey_ref": "docs/editorial/essay-arabic-correction-2026-10-04.md",
-          "semantic_control_ref": "docs/editorial/essay-arabic-correction-2026-10-04.md",
-          "decision": "REVISE",
-          "ariadne_style_readiness": "pass_complete",
-          "source_status": "READY_FOR_EDITORIAL_REVIEW",
-          "sha256": "c2428d7ceb1caaadb982c11641ad5b0c1c8022d2268c8d2b82a36eb9c85c9158",
-          "publication_approval": {
-            "approved": true,
-            "by": "Bjørn Moe Aldema",
-            "reference": "Author correction 2026-10-04: Arabic instead of Hindi, within the explicitly approved ten-language essay publication; fixed resulting bytes checked by executing assistant, not personally byte-reviewed by author.",
-            "sha256": "c2428d7ceb1caaadb982c11641ad5b0c1c8022d2268c8d2b82a36eb9c85c9158"
-          }
-        }
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/nb/index.html"
       }
+    ],
+    "stages": {
+      "helhetsinntrykk": "En ny inngang til ett essay på tre språk.",
+      "styrker": "Alle språk kan åpnes direkte.",
+      "stilprofil": "Kort inngang med essayets egen tittel og undertittel.",
+      "konkrete_svakheter": "En felles norskspråklig tittel ville skjult de oversatte versjonene.",
+      "forbedringsgrep": "Velg overskrift etter inngangens språk. Vis tre separate artikler via språklenkene i samme oppføring.",
+      "revidert_eksempelversjon": "Livsutfoldelsesfattigdom"
+    },
+    "decision": "COMBINE",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "7c181e30b208e4b9e42c59a826c9b63d41aff0636673dc8af747ad133ddfa147"
+    }
+  },
+  "public/en/index.html": {
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "305a64ff377b894d7bf8f7efa18de90fcbc6132b85f8c1e11fc9f1f3f1bded8e",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/en/index.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html#kilder",
+    "loaded_modules": [
+      {
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/en/index.html"
+      },
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/en/index.html"
+      }
+    ],
+    "stages": {
+      "helhetsinntrykk": "En ny inngang til ett essay på tre språk.",
+      "styrker": "Alle språk kan åpnes direkte.",
+      "stilprofil": "Kort inngang med essayets egen tittel og undertittel.",
+      "konkrete_svakheter": "En felles norskspråklig tittel ville skjult de oversatte versjonene.",
+      "forbedringsgrep": "Velg overskrift etter inngangens språk. Vis tre separate artikler via språklenkene i samme oppføring.",
+      "revidert_eksempelversjon": "Too Little Life of Our Own"
+    },
+    "decision": "COMBINE",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "305a64ff377b894d7bf8f7efa18de90fcbc6132b85f8c1e11fc9f1f3f1bded8e"
     }
   },
   "public/art/love-me-to-lunch.en.html": {
@@ -3532,71 +3419,81 @@
     }
   },
   "public/sitemap.html": {
-    "case_id": "EN-OMSORG-20261228",
-    "sha256": "4a27524f399ff708b2e2bbb9e0b974e0694452116b2393d7837d2b232230fcf6",
-    "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
-    "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
-    "reviewed_at": "2026-12-28",
-    "comparison_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html",
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "f50710c1c818316ed5c199d0efa467dea765f05c227036e28ce7ae39ca57cfe6",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
     "reader_journey_ref": "https://experimentalnewsroom.org/sitemap.html",
-    "semantic_control_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html#kilder",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.html#kilder",
     "loaded_modules": [
       {
-        "source": "Ragna Velde · Dynamic Editorial Lead, Diana · Communication and reader presence",
-        "revision": "main 2026-12-28",
-        "application_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html"
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/sitemap.html"
+      },
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/sitemap.html"
       }
     ],
     "stages": {
-      "helhetsinntrykk": "Norsk inngang til analysen, med lenke og tydelig språk.",
-      "styrker": "De ventende barna synliggjør hvem som bærer kostnaden.",
-      "stilprofil": "Konkrete situasjoner og åpne spørsmål.",
-      "konkrete_svakheter": "Nye oppføringer må ha samme tittel og ingress på alle flater.",
-      "forbedringsgrep": "Samme tittel, ingress og lenkemål i søk og på forsider.",
-      "revidert_eksempelversjon": "Far kjører ned med nøkkelen da sønnen har forsovet seg. Det interessante skjer når treneren spør hva som hendte."
+      "helhetsinntrykk": "En ny inngang til ett essay på tre språk.",
+      "styrker": "Alle språk kan åpnes direkte.",
+      "stilprofil": "Kort inngang med essayets egen tittel og undertittel.",
+      "konkrete_svakheter": "En felles norskspråklig tittel ville skjult de oversatte versjonene.",
+      "forbedringsgrep": "Velg overskrift etter inngangens språk. Vis tre separate artikler via språklenkene i samme oppføring.",
+      "revidert_eksempelversjon": "Livsutfoldelsesfattigdom"
     },
-    "decision": "REVISE",
+    "decision": "COMBINE",
     "ariadne_style_readiness": "pass_complete",
     "source_status": "READY_FOR_EDITORIAL_REVIEW",
     "publication_approval": {
       "approved": true,
       "by": "Bjørn Moe Aldema",
-      "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "4a27524f399ff708b2e2bbb9e0b974e0694452116b2393d7837d2b232230fcf6"
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "f50710c1c818316ed5c199d0efa467dea765f05c227036e28ce7ae39ca57cfe6"
     }
   },
   "public/sitemap.en.html": {
-    "case_id": "EN-OMSORG-20261228",
-    "sha256": "867df9d66b1d0474058f7fef62880bb6259db10f9615512927d99578ccbfe742",
-    "reviewer": "Experimental Newsroom · KI-assistert språk- og kildegjennomgang",
-    "execution_context": "Samme assistent, redaksjonell gjennomlesning etter førsteutkast",
-    "reviewed_at": "2026-12-28",
-    "comparison_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html",
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "ef4f1e91c8619f605c9355e1ffa029fabec1a82e486075ccd65995b657483577",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
     "reader_journey_ref": "https://experimentalnewsroom.org/sitemap.en.html",
-    "semantic_control_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html#kilder",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html#kilder",
     "loaded_modules": [
       {
-        "source": "Ragna Velde · Dynamic Editorial Lead, Diana · Communication and reader presence",
-        "revision": "main 2026-12-28",
-        "application_ref": "https://experimentalnewsroom.org/articles/nar-omsorg-blir-passivisering-2026.html"
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/sitemap.en.html"
+      },
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/sitemap.en.html"
       }
     ],
     "stages": {
-      "helhetsinntrykk": "Norsk inngang til analysen, med lenke og tydelig språk.",
-      "styrker": "De ventende barna synliggjør hvem som bærer kostnaden.",
-      "stilprofil": "Konkrete situasjoner og åpne spørsmål.",
-      "konkrete_svakheter": "Nye oppføringer må ha samme tittel og ingress på alle flater.",
-      "forbedringsgrep": "Samme tittel, ingress og lenkemål i søk og på forsider.",
-      "revidert_eksempelversjon": "Far kjører ned med nøkkelen da sønnen har forsovet seg. Det interessante skjer når treneren spør hva som hendte."
+      "helhetsinntrykk": "En ny inngang til ett essay på tre språk.",
+      "styrker": "Alle språk kan åpnes direkte.",
+      "stilprofil": "Kort inngang med essayets egen tittel og undertittel.",
+      "konkrete_svakheter": "En felles norskspråklig tittel ville skjult de oversatte versjonene.",
+      "forbedringsgrep": "Velg overskrift etter inngangens språk. Vis tre separate artikler via språklenkene i samme oppføring.",
+      "revidert_eksempelversjon": "Too Little Life of Our Own"
     },
-    "decision": "REVISE",
+    "decision": "COMBINE",
     "ariadne_style_readiness": "pass_complete",
     "source_status": "READY_FOR_EDITORIAL_REVIEW",
     "publication_approval": {
       "approved": true,
       "by": "Bjørn Moe Aldema",
-      "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
-      "sha256": "867df9d66b1d0474058f7fef62880bb6259db10f9615512927d99578ccbfe742"
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "ef4f1e91c8619f605c9355e1ffa029fabec1a82e486075ccd65995b657483577"
     }
   },
   "public/articles/nar-ansvaret-kommer-hjem-2026.html": {
@@ -9886,6 +9783,123 @@
       "by": "Bjørn Moe Aldema",
       "reference": "28.12.2026 · Explicit instruction to write, complete and publish Når omsorg blir passivisering in Experimental Newsroom. Applies to the resulting finished article. No separate personal reading claimed.",
       "sha256": "bc53527f8e6c2a660cabf064ca8e5d077addc970e6cf3a5bcc2c8b310f849498"
+    }
+  },
+  "public/articles/livsutfoldelsesfattigdom-2026.en.html": {
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "d3b7424d72ee22002fd3d363a7010163b91c245c785a9493d48b72ca981f2cf0",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html#kilder",
+    "loaded_modules": [
+      {
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html"
+      },
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.en.html"
+      }
+    ],
+    "stages": {
+      "helhetsinntrykk": "Et essay om hva vi får tid og råderett til når vi slipper å bære vann.",
+      "styrker": "Brevets fisketur lar leseren prøve verdien av den sparte tiden. Kokken korrigerer fortellerens første dom om kjøkkenet.",
+      "stilprofil": "En selvironisk førsteperson. Som i «Indre frihet, ytre virkelighet» blir et hverdagsmotiv prøvd på nytt. Hengselet tar opp reparasjonsvilkårene fra «Telefonen kan repareres. Men kan du velge det?»",
+      "konkrete_svakheter": "Kjøkkenets tilstand alene kan ikke avgjøre hvem det fungerer for. Oppkok på to plater med ulik effekt kan heller ikke gi en generell energigevinst.",
+      "forbedringsgrep": "Bevar den senkede benkeplaten, kokkens perspektiv, måleforbeholdet og den presiserte tegningen. Eget kildeavsnitt etter brevet. Kontrollert mot de to andre språkversjonene.",
+      "revidert_eksempelversjon": "I’ve often thought since that it was one of the finest fishing trips we ever had."
+    },
+    "decision": "KEEP",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "d3b7424d72ee22002fd3d363a7010163b91c245c785a9493d48b72ca981f2cf0"
+    }
+  },
+  "public/articles/livsutfoldelsesfattigdom-2026.fr.html": {
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "4fb5e7d0dcd67d8a5e00a817a43886922694c6d4330525073f283e542646a6ed",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.fr.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.fr.html#kilder",
+    "loaded_modules": [
+      {
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.fr.html"
+      },
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.fr.html"
+      }
+    ],
+    "stages": {
+      "helhetsinntrykk": "Et essay om hva vi får tid og råderett til når vi slipper å bære vann.",
+      "styrker": "Brevets fisketur lar leseren prøve verdien av den sparte tiden. Kokken korrigerer fortellerens første dom om kjøkkenet.",
+      "stilprofil": "En selvironisk førsteperson. Som i «Indre frihet, ytre virkelighet» blir et hverdagsmotiv prøvd på nytt. Hengselet tar opp reparasjonsvilkårene fra «Telefonen kan repareres. Men kan du velge det?»",
+      "konkrete_svakheter": "Kjøkkenets tilstand alene kan ikke avgjøre hvem det fungerer for. Oppkok på to plater med ulik effekt kan heller ikke gi en generell energigevinst.",
+      "forbedringsgrep": "Bevar den senkede benkeplaten, kokkens perspektiv, måleforbeholdet og den presiserte tegningen. Eget kildeavsnitt etter brevet. Kontrollert mot de to andre språkversjonene.",
+      "revidert_eksempelversjon": "Je me suis souvent dit depuis que c’était l’une de nos plus belles parties de pêche."
+    },
+    "decision": "KEEP",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "4fb5e7d0dcd67d8a5e00a817a43886922694c6d4330525073f283e542646a6ed"
+    }
+  },
+  "public/articles/livsutfoldelsesfattigdom-2026.html": {
+    "case_id": "EN-LIVSUTFOLDELSESFATTIGDOM-20261231",
+    "sha256": "efeb83794c1c4d4990943ffe9486a0eaaebadd70bf7112a7fa4a5abed2476a72",
+    "reviewer": "Experimental Newsroom · KI-assistert redaksjonell sluttkontroll",
+    "execution_context": "Samme assistent, kilde- og språksammenligning på norsk, engelsk og fransk.",
+    "reviewed_at": "2026-12-31",
+    "comparison_ref": "https://experimentalnewsroom.org/articles/indre-frihet-ytre-virkelighet-2026.html",
+    "reader_journey_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.html",
+    "semantic_control_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.html#kilder",
+    "loaded_modules": [
+      {
+        "source": "Experimental Newsroom · editorial text house style",
+        "revision": "2026-12-18",
+        "application_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.html"
+      },
+      {
+        "source": "Ariadne · language comparison and realization workflow",
+        "revision": "2026-09-13",
+        "application_ref": "https://experimentalnewsroom.org/articles/livsutfoldelsesfattigdom-2026.html"
+      }
+    ],
+    "stages": {
+      "helhetsinntrykk": "Et essay om hva vi får tid og råderett til når vi slipper å bære vann.",
+      "styrker": "Brevets fisketur lar leseren prøve verdien av den sparte tiden. Kokken korrigerer fortellerens første dom om kjøkkenet.",
+      "stilprofil": "En selvironisk førsteperson. Som i «Indre frihet, ytre virkelighet» blir et hverdagsmotiv prøvd på nytt. Hengselet tar opp reparasjonsvilkårene fra «Telefonen kan repareres. Men kan du velge det?»",
+      "konkrete_svakheter": "Kjøkkenets tilstand alene kan ikke avgjøre hvem det fungerer for. Oppkok på to plater med ulik effekt kan heller ikke gi en generell energigevinst.",
+      "forbedringsgrep": "Bevar den senkede benkeplaten, kokkens perspektiv, måleforbeholdet og den presiserte tegningen. Eget kildeavsnitt etter brevet. Kontrollert mot de to andre språkversjonene.",
+      "revidert_eksempelversjon": "Jeg har mange ganger siden tenkt at det var en av de fineste fisketurene vi har hatt."
+    },
+    "decision": "KEEP",
+    "ariadne_style_readiness": "pass_complete",
+    "source_status": "READY_FOR_EDITORIAL_REVIEW",
+    "publication_approval": {
+      "approved": true,
+      "by": "Bjørn Moe Aldema",
+      "reference": "31.12.2026 · Explicit editorial instruction to compare and publish Livsutfoldelsesfattigdom, version 3 in three languages. Covers the resulting essay and its listings. No separate review of generated HTML by the author claimed.",
+      "sha256": "efeb83794c1c4d4990943ffe9486a0eaaebadd70bf7112a7fa4a5abed2476a72"
     }
   }
 }

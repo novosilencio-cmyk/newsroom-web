@@ -1,5 +1,55 @@
 [
   {
+    "id": "livsutfoldelsesfattigdom-2026",
+    "section": "Essay",
+    "region": "Global",
+    "country": "",
+    "type": "Essay",
+    "language": "nb",
+    "url": "articles/livsutfoldelsesfattigdom-2026.html",
+    "title": "Livsutfoldelsesfattigdom",
+    "summary": "Når forbruket fortrenger livet",
+    "published": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "priority": 0,
+    "author_name": "Bjørn Moe Aldema",
+    "translations": {
+      "nb": {
+        "url": "articles/livsutfoldelsesfattigdom-2026.html",
+        "title": "Livsutfoldelsesfattigdom",
+        "summary": "Når forbruket fortrenger livet"
+      },
+      "en": {
+        "url": "articles/livsutfoldelsesfattigdom-2026.en.html",
+        "title": "Too Little Life of Our Own",
+        "summary": "When consumption crowds out life"
+      },
+      "fr": {
+        "url": "articles/livsutfoldelsesfattigdom-2026.fr.html",
+        "title": "Si peu de vie à soi",
+        "summary": "Quand la consommation prend la place de la vie"
+      }
+    },
+    "tags": {
+      "nb": [
+        "livsutfoldelse",
+        "tid",
+        "forbruk",
+        "frihet"
+      ],
+      "en": [
+        "time",
+        "consumption",
+        "freedom"
+      ],
+      "fr": [
+        "temps",
+        "consommation",
+        "liberté"
+      ]
+    }
+  },
+  {
     "id": "nar-omsorg-blir-passivisering-2026",
     "section": "Samfunn",
     "region": "Europa",
